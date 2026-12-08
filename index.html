@@ -5,13 +5,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- 검색엔진 소유권 인증 -->
 <meta name="naver-site-verification" content="9e06aae381fedff78777685939cd0cefa05f7b34">
 <meta name="google-site-verification" content="Z9FvSN0Y6b7zhsi8yw2GwDXDJMy3e5DSwOV0v49O-F8">
 
-<title>KDRONE26 | 드론청소 전문업체 | 건물 외벽·태양광 청소</title>
+<title>KDRONE26 | 드론청소 전문기업 · 건물 외벽·태양광 청소</title>
 
-<meta name="description" content="KDRONE26 한국드론청소 | 건물 외벽·태양광패널·유리창·간판·부분청소 전문. 청소드론을 활용한 현장 맞춤형 드론청소와 전국 출장 상담을 제공합니다.">
+<meta name="description" content="KDRONE26 한국드론청소. 건물 외벽, 태양광패널, 유리창, 간판 및 부분청소 전문. 청소드론을 활용한 현장 맞춤형 드론청소와 전국 출장 상담을 제공합니다.">
 <meta name="keywords" content="KDRONE26, 한국드론청소, 드론청소, 청소드론, 건물외벽청소, 태양광패널청소, 유리창청소, 간판청소, 부분청소">
 <meta name="author" content="KDRONE26 · 한국드론청소">
 <meta name="robots" content="index, follow">
@@ -21,7 +20,7 @@
 <link rel="apple-touch-icon" href="/favicon.png">
 
 <meta property="og:site_name" content="KDRONE26 · 한국드론청소">
-<meta property="og:title" content="KDRONE26 | 드론청소 전문업체">
+<meta property="og:title" content="KDRONE26 | 드론청소 전문기업">
 <meta property="og:description" content="건물 외벽·태양광패널·유리창·간판·부분청소 전문. 청소드론을 활용한 현장 맞춤형 드론청소 서비스를 제공합니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kdrone26.github.io/">
@@ -29,11 +28,10 @@
 <meta property="og:image" content="https://kdrone26.github.io/드론메인.png">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="KDRONE26 | 드론청소 전문업체">
+<meta name="twitter:title" content="KDRONE26 | 드론청소 전문기업">
 <meta name="twitter:description" content="건물 외벽·태양광패널·유리창·간판·부분청소 전문">
 <meta name="twitter:image" content="https://kdrone26.github.io/드론메인.png">
 
-<!-- 구조화 데이터 -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,7 +47,7 @@
       "@type": "WebPage",
       "@id": "https://kdrone26.github.io/#webpage",
       "url": "https://kdrone26.github.io/",
-      "name": "KDRONE26 | 드론청소 전문업체",
+      "name": "KDRONE26 | 드론청소 전문기업",
       "description": "KDRONE26 한국드론청소. 건물 외벽, 태양광패널, 유리창, 간판 및 부분청소 전문업체",
       "inLanguage": "ko-KR",
       "isPartOf": {
@@ -86,479 +84,927 @@
 </script>
 
 <style>
+:root {
+    --navy: #10243b;
+    --navy-dark: #0a192b;
+    --blue: #1768a6;
+    --blue-light: #eaf2f8;
+    --text: #263445;
+    --muted: #687789;
+    --line: #dce3ea;
+    --bg: #f5f7f9;
+    --white: #ffffff;
+    --max-width: 1180px;
+}
+
 * {
     box-sizing: border-box;
 }
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 75px;
+    scroll-padding-top: 85px;
 }
 
 body {
     margin: 0;
     font-family: Arial, "Noto Sans KR", sans-serif;
-    color: #263445;
+    color: var(--text);
     line-height: 1.75;
-    background: #fff;
+    background: var(--white);
+    word-break: keep-all;
 }
 
 a {
+    color: inherit;
     transition: 0.2s ease;
 }
 
-header {
-    background: linear-gradient(135deg, #071a35 0%, #073b78 55%, #0876c9 100%);
-    color: white;
-    text-align: center;
-    padding: 65px 20px 60px;
+img {
+    max-width: 100%;
+}
+
+.container {
+    width: min(var(--max-width), calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* 상단 기업형 헤더 */
+
+.top-line {
+    height: 4px;
+    background: var(--blue);
+}
+
+.site-header {
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    width: min(var(--max-width), calc(100% - 48px));
+    min-height: 88px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.brand {
+    display: inline-flex;
+    flex-direction: column;
+    text-decoration: none;
+    flex-shrink: 0;
 }
 
 .logo {
-    font-size: 54px;
+    font-size: 34px;
     font-weight: 900;
-    letter-spacing: 1px;
-    line-height: 1.2;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
 }
 
-.logo .k,
-.footer-logo .k {
-    color: #E60012;
+.logo .k {
+    color: #e60012;
 }
 
 .logo .drone {
-    color: #fff;
+    color: var(--navy);
 }
 
 .logo .number {
-    color: #3297ff;
+    color: var(--blue);
 }
 
-.footer-logo .drone {
-    color: #fff;
-}
-
-.footer-logo .number {
-    color: #3297ff;
-}
-
-.slogan {
-    color: #7CFC00;
-    font-size: 21px;
-    font-weight: bold;
-    margin: 10px 0;
-}
-
-.brand-name {
-    font-size: 20px;
-    font-weight: bold;
-    margin: 5px 0 20px;
+.brand-sub {
+    color: #526174;
+    font-size: 12px;
+    font-weight: 700;
     letter-spacing: 2px;
+    margin-top: 5px;
 }
 
-header h1 {
-    font-size: 34px;
-    margin: 18px 0 10px;
-    line-height: 1.4;
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 27px;
 }
 
-header p {
+.main-nav a {
+    color: #26384b;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.main-nav a:hover {
+    color: var(--blue);
+}
+
+.header-contact {
+    display: inline-block;
+    padding: 10px 17px;
+    color: white !important;
+    background: var(--navy);
+    border-radius: 3px;
+}
+
+.header-contact:hover {
+    background: var(--blue);
+}
+
+/* 메인 비주얼 */
+
+.hero {
+    background: #f3f6f8;
+    border-bottom: 1px solid #e4e9ee;
+}
+
+.hero-inner {
+    width: min(var(--max-width), calc(100% - 48px));
+    min-height: 510px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.hero-copy {
+    padding: 10px 0;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.35;
+    letter-spacing: -1.7px;
+    margin: 0 0 22px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    color: #536477;
     font-size: 17px;
-    margin: 7px 0;
+    line-height: 1.9;
+    margin: 0 0 15px;
 }
 
-.button-area {
+.hero-services {
+    color: #253d56;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 24px 0 0;
+    padding-top: 20px;
+    border-top: 1px solid #d7e0e8;
+}
+
+.hero-image-wrap {
+    background: white;
+    padding: 10px;
+    border: 1px solid #dfe5eb;
+    box-shadow: 0 15px 35px rgba(16, 36, 59, 0.09);
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: 365px;
+    object-fit: cover;
+}
+
+.hero-actions {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
     gap: 10px;
-    margin-top: 25px;
+    margin-top: 30px;
 }
 
-.call-button,
-.sms-button,
-.kakao-button,
-.blog-button {
-    display: inline-block;
-    color: white;
-    padding: 13px 23px;
-    border-radius: 30px;
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 47px;
+    padding: 11px 20px;
+    border: 1px solid transparent;
+    border-radius: 3px;
     text-decoration: none;
-    font-weight: bold;
-    font-size: 15px;
-    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
 }
 
-.call-button {
-    background: #16a36a;
+.btn-primary {
+    background: var(--navy);
+    color: white;
 }
 
-.sms-button {
-    background: #0876d1;
+.btn-primary:hover {
+    background: var(--blue);
 }
 
-.kakao-button {
-    background: #FEE500;
+.btn-outline {
+    color: var(--navy);
+    border-color: #aab7c4;
+    background: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+}
+
+.btn-kakao {
+    background: #fee500;
     color: #222;
 }
 
-.blog-button {
-    background: #03C75A;
+.btn-kakao:hover {
+    background: #f4dc00;
 }
 
-.call-button:hover,
-.sms-button:hover,
-.kakao-button:hover,
-.blog-button:hover {
-    opacity: 0.85;
-    transform: translateY(-2px);
+/* 핵심 안내 영역 */
+
+.info-strip {
+    background: var(--navy);
+    color: white;
 }
 
-.main-image-section {
-    width: 100%;
-    padding: 35px 20px;
-    text-align: center;
-    background: #f4f8fc;
-}
-
-.main-image {
-    display: block;
-    width: min(100%, 850px);
-    height: auto;
+.info-strip-inner {
+    width: min(var(--max-width), calc(100% - 48px));
     margin: 0 auto;
-    border-radius: 18px;
-    box-shadow: 0 10px 35px rgba(10, 40, 75, 0.12);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
 }
 
-nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(255,255,255,0.97);
-    border-bottom: 1px solid #dce5ef;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
-    text-align: center;
-    padding: 15px 5px;
+.info-item {
+    padding: 23px 25px;
+    border-right: 1px solid rgba(255,255,255,0.16);
 }
 
-nav a {
-    color: #183653;
-    text-decoration: none;
-    margin: 0 10px;
-    font-weight: bold;
-    font-size: 14px;
+.info-item:first-child {
+    border-left: 1px solid rgba(255,255,255,0.16);
 }
 
-nav a:hover {
-    color: #0876c9;
-}
-
-section {
-    max-width: 1120px;
-    margin: auto;
-    padding: 65px 25px;
-}
-
-h2 {
-    font-size: 29px;
-    color: #102e50;
-    border-left: 5px solid #0876c9;
-    padding-left: 14px;
-    margin: 0 0 30px;
-    line-height: 1.4;
-}
-
-section p {
+.info-item strong {
+    display: block;
     font-size: 16px;
+    margin-bottom: 4px;
 }
 
-.intro {
+.info-item span {
+    color: #c4d1df;
+    font-size: 13px;
+}
+
+/* 공통 섹션 */
+
+section.content-section {
+    padding: 82px 0;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1.4;
+    letter-spacing: -0.7px;
+    margin: 0 0 12px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0;
+    max-width: 760px;
+}
+
+.section-heading.center {
     text-align: center;
-    background: #f2f7fc;
-    max-width: 100%;
-    padding-left: max(25px, calc((100% - 1050px) / 2));
-    padding-right: max(25px, calc((100% - 1050px) / 2));
 }
 
-.intro h2 {
-    border-left: none;
-    padding-left: 0;
+.section-heading.center p {
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.intro strong {
-    font-size: 21px;
-    color: #075da8;
+/* 회사소개 */
+
+.about-section {
+    background: white;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    align-items: start;
+}
+
+.about-title {
+    color: var(--navy);
+    font-size: 27px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.about-title span {
+    color: var(--blue);
+}
+
+.about-text p {
+    color: #536477;
+    font-size: 15px;
+    margin: 0 0 17px;
+}
+
+.about-text strong {
+    color: var(--navy);
+}
+
+/* 서비스 */
+
+.service-section {
+    background: var(--bg);
 }
 
 .service-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
 }
 
-.service {
-    display: block;
-    border: 1px solid #dce6f0;
-    border-radius: 15px;
+.service-card {
+    min-height: 210px;
+    display: flex;
+    flex-direction: column;
     padding: 27px;
     background: white;
-    box-shadow: 0 5px 18px rgba(14, 53, 91, 0.05);
-    transition: 0.2s;
-}
-
-.service:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 25px rgba(14, 53, 91, 0.12);
-    border-color: #83b9e8;
-}
-
-.service h3 {
-    margin-top: 0;
-    font-size: 21px;
-    color: #075da8;
-}
-
-.service p {
-    margin-bottom: 0;
-    color: #526477;
-}
-
-.service-link {
-    color: inherit;
+    border: 1px solid var(--line);
     text-decoration: none;
+    transition: 0.2s ease;
 }
 
-.why {
-    max-width: 100%;
-    background: #f2f7fc;
-    padding-left: max(25px, calc((100% - 1070px) / 2));
-    padding-right: max(25px, calc((100% - 1070px) / 2));
+.service-card:hover {
+    border-color: #8caecb;
+    box-shadow: 0 9px 24px rgba(16, 36, 59, 0.08);
+    transform: translateY(-3px);
 }
 
-.why-box {
+.service-number {
+    color: #8a9bad;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 20px;
+    margin: 0 0 10px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 0;
+    flex: 1;
+}
+
+.service-more {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+/* 드론청소 안내 */
+
+.drone-section {
     background: white;
-    border-radius: 14px;
-    padding: 24px 27px;
-    margin: 15px 0;
-    border: 1px solid #dce6f0;
 }
 
-.why-box h3 {
-    color: #075da8;
-    margin-top: 0;
-}
-
-.why-box p {
-    margin-bottom: 0;
-}
-
-.work-list {
-    font-size: 17px;
+.drone-intro {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 5px 25px;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: start;
 }
 
-.work-list p {
-    margin: 8px 0;
-    padding: 12px 15px;
-    background: #f5f8fc;
-    border-radius: 8px;
+.drone-intro p {
+    color: #536477;
+    font-size: 15px;
+    margin: 0 0 16px;
 }
 
-.region-area {
-    border: 1px solid #dce6f0;
-    border-radius: 14px;
-    padding: 23px 25px;
-    margin: 18px 0;
-    background: #fff;
-    box-shadow: 0 4px 14px rgba(14, 53, 91, 0.04);
-}
-
-.region-area h3 {
-    margin-top: 0;
-    font-size: 21px;
-    color: #0876c9;
-}
-
-.region-area a {
-    color: #075da8;
-    font-weight: bold;
+.drone-intro a {
+    color: var(--blue);
+    font-weight: 700;
     text-decoration: none;
 }
 
-.region-area a:hover {
+.drone-intro a:hover {
     text-decoration: underline;
 }
 
+.drone-note {
+    background: #f3f6f8;
+    border-left: 4px solid var(--blue);
+    padding: 25px 28px;
+}
+
+.drone-note strong {
+    display: block;
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.drone-note p {
+    margin: 0;
+}
+
+/* 작업 프로세스 */
+
+.process-section {
+    background: #f3f6f8;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.process-card {
+    padding: 25px 20px;
+    background: white;
+    border: 1px solid var(--line);
+}
+
+.process-step {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.process-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 12px 0 8px;
+}
+
+.process-card p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+/* 작업 분야 */
+
+.work-section {
+    background: white;
+}
+
+.work-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-top: 1px solid var(--line);
+}
+
+.work-list p {
+    margin: 0;
+    padding: 16px 15px;
+    border-bottom: 1px solid var(--line);
+    color: #43566a;
+    font-size: 15px;
+}
+
+.work-list p::before {
+    content: "—";
+    color: var(--blue);
+    font-weight: 800;
+    margin-right: 12px;
+}
+
+/* 출장 지역 */
+
+.area-section {
+    background: var(--bg);
+}
+
+.region-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.region-card {
+    padding: 23px 25px;
+    background: white;
+    border: 1px solid var(--line);
+}
+
+.region-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin: 0 0 9px;
+}
+
+.region-card p {
+    color: #586a7c;
+    font-size: 14px;
+    margin: 0;
+}
+
+.region-card a {
+    color: var(--blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.region-card a:hover {
+    text-decoration: underline;
+}
+
+.region-wide {
+    grid-column: 1 / -1;
+    background: var(--navy);
+    border-color: var(--navy);
+}
+
+.region-wide h3,
+.region-wide p {
+    color: white;
+}
+
+/* FAQ */
+
+.faq-section {
+    background: white;
+}
+
+.faq-list {
+    border-top: 1px solid var(--line);
+}
+
 .faq {
-    border-bottom: 1px solid #dce6f0;
-    padding: 19px 5px;
+    padding: 22px 5px;
+    border-bottom: 1px solid var(--line);
 }
 
 .faq strong {
     display: block;
-    font-size: 18px;
-    color: #075da8;
+    color: var(--navy);
+    font-size: 16px;
     margin-bottom: 7px;
 }
 
 .faq p {
+    color: var(--muted);
+    font-size: 14px;
     margin: 0;
 }
 
-.contact {
-    max-width: 100%;
-    background: linear-gradient(135deg, #071a35 0%, #073b78 60%, #075da8 100%);
+/* 문의 영역 */
+
+.contact-section {
+    background: var(--navy);
     color: white;
     text-align: center;
-    padding: 65px 20px;
+    padding: 75px 20px;
 }
 
-.contact h2 {
+.contact-section .section-label {
+    color: #9ec8e8;
+}
+
+.contact-section h2 {
     color: white;
-    border-left: none;
-    padding-left: 0;
-}
-
-.contact p {
-    color: #e3edf8;
-}
-
-.contact strong {
-    color: #7CFC00;
-}
-
-.phone {
-    display: inline-block;
     font-size: 32px;
-    font-weight: bold;
-    color: white;
-    text-decoration: none;
-    margin: 15px 0;
+    margin: 0 0 12px;
 }
+
+.contact-section p {
+    color: #d1dce7;
+    font-size: 15px;
+    margin: 7px 0;
+}
+
+.contact-phone {
+    display: inline-block;
+    color: white;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-decoration: none;
+    margin: 18px 0 22px;
+}
+
+.contact-phone:hover {
+    color: #a9d5f5;
+}
+
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.contact-actions .btn-outline {
+    color: white;
+    background: transparent;
+    border-color: #8295a9;
+}
+
+.contact-actions .btn-outline:hover {
+    border-color: white;
+}
+
+/* 푸터 */
 
 footer {
-    background: #061326;
+    background: var(--navy-dark);
     color: white;
-    text-align: center;
-    padding: 42px 20px;
+    padding: 38px 20px;
 }
 
-.footer-logo {
-    font-size: 30px;
-    font-weight: 900;
+.footer-inner {
+    width: min(var(--max-width), calc(100% - 20px));
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.footer-brand .logo {
+    font-size: 27px;
+}
+
+.footer-brand .brand-sub {
+    color: #bdc9d5;
 }
 
 .footer-slogan {
-    color: #7CFC00;
-    font-weight: bold;
-    margin: 8px 0 20px;
+    color: #d2dce6;
+    font-size: 13px;
+    margin-top: 10px;
 }
 
 .footer-info {
-    color: #d4deea;
-    font-size: 14px;
+    color: #b8c5d2;
+    font-size: 13px;
     line-height: 2;
+    text-align: right;
 }
 
-@media (max-width: 700px) {
-    header {
-        padding: 45px 15px;
+.footer-info strong {
+    color: white;
+}
+
+/* 반응형 */
+
+@media (max-width: 900px) {
+    .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 18px 0;
+        gap: 17px;
+    }
+
+    .main-nav {
+        justify-content: flex-start;
+        gap: 18px;
+    }
+
+    .hero-inner {
+        gap: 30px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-layout {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 650px) {
+    .container,
+    .header-inner,
+    .hero-inner,
+    .info-strip-inner {
+        width: calc(100% - 36px);
+    }
+
+    .header-inner {
+        align-items: center;
+    }
+
+    .brand {
+        align-items: center;
     }
 
     .logo {
-        font-size: 42px;
+        font-size: 31px;
     }
 
-    header h1 {
-        font-size: 25px;
+    .main-nav {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 19px;
+        padding: 5px 0 8px;
     }
 
-    header p {
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .header-contact {
+        display: none !important;
+    }
+
+    .hero-inner {
+        grid-template-columns: 1fr;
+        padding-top: 42px;
+        padding-bottom: 42px;
+        gap: 28px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
         font-size: 14px;
     }
 
-    .slogan {
-        font-size: 17px;
+    .hero-image {
+        height: auto;
+        max-height: 330px;
+        object-fit: contain;
     }
 
-    .brand-name {
-        font-size: 17px;
-    }
-
-    .button-area {
+    .hero-actions {
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 8px;
-        width: 100%;
-        max-width: 440px;
-        margin: 22px auto 0;
     }
 
-    .call-button,
-    .sms-button,
-    .kakao-button,
-    .blog-button {
-        display: block;
-        width: 100%;
-        padding: 12px 5px;
-        border-radius: 22px;
-        font-size: 12px;
-        text-align: center;
-    }
-
-    nav {
-        padding: 11px 3px;
-        white-space: nowrap;
-        overflow-x: auto;
-        text-align: left;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 0 7px;
+    .btn {
+        padding: 11px 9px;
         font-size: 12px;
     }
 
-    section {
-        padding: 45px 18px;
+    .info-strip-inner {
+        grid-template-columns: 1fr;
     }
 
-    h2 {
-        font-size: 24px;
+    .info-item,
+    .info-item:first-child {
+        border-left: 0;
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,0.16);
+        padding: 16px 5px;
+    }
+
+    section.content-section {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .about-layout,
+    .drone-intro {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-title {
+        font-size: 23px;
     }
 
     .service-grid {
         grid-template-columns: 1fr;
-        gap: 13px;
+        gap: 12px;
     }
 
-    .service {
-        padding: 22px;
+    .service-card {
+        min-height: 175px;
+        padding: 23px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .process-card {
+        padding: 18px 15px;
+    }
+
+    .process-card h3 {
+        font-size: 15px;
+    }
+
+    .process-card p {
+        font-size: 12px;
     }
 
     .work-list {
         grid-template-columns: 1fr;
-        font-size: 15px;
     }
 
-    .region-area {
-        padding: 20px;
+    .work-list p {
+        font-size: 14px;
+        padding: 13px 8px;
     }
 
-    .phone {
-        font-size: 25px;
+    .region-grid {
+        grid-template-columns: 1fr;
     }
 
-    .main-image-section {
-        padding: 22px 12px;
+    .region-wide {
+        grid-column: auto;
     }
 
-    .intro,
-    .why {
-        padding-left: 18px;
-        padding-right: 18px;
+    .contact-section {
+        padding: 55px 18px;
+    }
+
+    .contact-section h2 {
+        font-size: 27px;
+    }
+
+    .contact-phone {
+        font-size: 29px;
+    }
+
+    .contact-actions {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-brand {
+        text-align: center;
+    }
+
+    .footer-info {
+        text-align: center;
     }
 }
 </style>
@@ -566,278 +1012,529 @@ footer {
 
 <body>
 
-<header>
-    <div class="logo">
-        <span class="k">K</span><span class="drone">DRONE</span><span class="number">26</span>
-    </div>
+<div class="top-line"></div>
 
-    <p class="slogan">이륙하는 순간 깨끗함이 시작된다.</p>
-    <p class="brand-name">한국드론청소</p>
+<header class="site-header">
+    <div class="header-inner">
 
-    <h1>KDRONE26 드론청소 전문업체 · 청소드론</h1>
+        <a href="/" class="brand" aria-label="KDRONE26 홈페이지">
+            <div class="logo">
+                <span class="k">K</span><span class="drone">DRONE</span><span class="number">26</span>
+            </div>
+            <div class="brand-sub">한국드론청소</div>
+        </a>
 
-    <p>건물 외벽 · 태양광패널 · 유리창 · 간판 · 부분청소</p>
-    <p>사람이 접근하기 어려운 높은 위치의 청소를 드론을 활용하여 현장 조건에 맞게 상담합니다.</p>
-    <p>서울 · 경기 · 인천 · 전국 출장 상담</p>
+        <nav class="main-nav" aria-label="주요 메뉴">
+            <a href="#about">회사소개</a>
+            <a href="#drone">드론청소</a>
+            <a href="#service">서비스</a>
+            <a href="#process">작업절차</a>
+            <a href="#work">작업분야</a>
+            <a href="#area">출장지역</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contact" class="header-contact">상담문의</a>
+        </nav>
 
-    <div class="button-area">
-        <a class="call-button" href="tel:01090918826">전화 상담하기</a>
-        <a class="sms-button" href="sms:01090918826">문자 상담하기</a>
-        <a class="kakao-button" href="https://pf.kakao.com/_MxlrZX/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
-        <a class="blog-button" href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
     </div>
 </header>
 
-<section class="main-image-section">
-    <img src="드론메인.png"
-         alt="KDRONE26 한국드론청소 드론청소 전문업체 대표 이미지"
-         class="main-image">
-</section>
+<main>
 
-<nav>
-    <a href="#about">회사소개</a>
-    <a href="#drone">드론청소</a>
-    <a href="#service">서비스</a>
-    <a href="#work">작업분야</a>
-    <a href="#area">출장지역</a>
-    <a href="#faq">FAQ</a>
-    <a href="#contact">문의</a>
-</nav>
+<!-- 메인 비주얼 -->
 
-<section id="about" class="intro">
-    <h2>KDRONE26 · 한국드론청소</h2>
-    <p><strong>드론청소 전문업체</strong></p>
+<section class="hero">
+    <div class="hero-inner">
 
-    <p>
-        KDRONE26 · 한국드론청소는 건물 외벽청소, 태양광패널청소,
-        유리창청소, 간판청소 및 부분청소를 상담하는 드론청소 전문업체입니다.
-    </p>
+        <div class="hero-copy">
+            <span class="eyebrow">DRONE CLEANING SOLUTION</span>
 
-    <p>
-        높은 건물 외벽이나 고층 유리창, 높은 위치의 시설물처럼 사람이 직접 접근하기 어려운
-        현장을 확인하고 건물 높이와 주변 환경, 오염 상태 등을 고려하여 적합한 청소 방법을 제안합니다.
-    </p>
+            <h1>
+                건물 관리의 새로운 기준,<br>
+                <span>드론청소 전문기업</span>
+            </h1>
 
-    <p>
-        건물 전체 청소뿐만 아니라 오염이 발생한 특정 구간만 선택하는
-        <strong>부분청소</strong>도 상담할 수 있습니다.
-    </p>
-</section>
+            <p class="hero-description">
+                KDRONE26 · 한국드론청소는 청소드론을 활용하여
+                건물 외벽과 태양광패널, 유리창 및 각종 시설물의
+                현장 맞춤형 청소 솔루션을 제공합니다.
+            </p>
 
-<section id="drone">
-    <h2>드론청소란 무엇인가</h2>
+            <p class="hero-services">
+                건물 외벽 · 태양광패널 · 유리창 · 간판 · 부분청소
+            </p>
 
-    <p>
-        드론청소는 청소용 드론과 고압 세척 장비 등을 활용하여
-        사람이 직접 접근하기 어려운 높은 위치의 외벽과 시설물을 청소하는 방식입니다.
-    </p>
-
-    <p>
-        고층 건물 외벽, 유리창, 태양광패널, 간판 및 각종 시설물 등
-        현장 조건에 따라 다양한 청소 방법을 검토할 수 있습니다.
-    </p>
-
-    <p>
-        KDRONE26은 건물 높이와 외벽 재질, 오염 상태 및 주변 환경 등을 확인하여
-        현장에 적합한 작업 방법을 상담합니다.
-    </p>
-
-    <p>
-        드론청소 작업 원리와 실제 현장 사례는
-        <a href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">KDRONE26 네이버 블로그</a>에서도 확인할 수 있습니다.
-    </p>
-</section>
-
-<section id="service">
-    <h2>드론청소 주요 서비스</h2>
-
-    <div class="service-grid">
-
-        <a class="service service-link" href="exterior-cleaning.html">
-            <h3>건물 외벽청소</h3>
-            <p>아파트, 상가, 공장, 창고 및 각종 건물 외벽의 먼지와 오염물을 현장 조건에 맞춰 청소 방법을 상담합니다.</p>
-        </a>
-
-        <a class="service service-link" href="solar-cleaning.html">
-            <h3>태양광패널청소</h3>
-            <p>공장, 창고, 축사, 주택 등에 설치된 태양광패널의 먼지와 오염물을 관리하고 현장 조건에 맞는 청소 방법을 상담합니다.</p>
-        </a>
-
-        <div class="service">
-            <h3>유리창청소</h3>
-            <p>고층 건물 외부 유리창 등 사람이 직접 접근하기 어려운 유리면의 청소 가능 여부와 작업 방법을 상담합니다.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#contact">상담 및 견적 문의</a>
+                <a class="btn btn-outline" href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">작업 사례 확인</a>
+            </div>
         </div>
 
-        <div class="service">
-            <h3>간판·시설물청소</h3>
-            <p>높은 위치에 설치된 건물 외부 간판과 각종 시설물의 오염 상태를 확인하고 현장에 맞는 청소 방법을 상담합니다.</p>
-        </div>
-
-        <div class="service">
-            <h3>부분청소</h3>
-            <p>건물 전체가 아닌 오염이 발생한 특정 구간을 선택하여 필요한 부분만 집중적으로 청소하는 방법을 상담합니다.</p>
-        </div>
-
-        <div class="service">
-            <h3>공장·창고 청소</h3>
-            <p>공장과 창고의 외벽 및 시설물, 태양광발전설비 등 높은 위치의 청소 작업을 상담합니다.</p>
+        <div class="hero-image-wrap">
+            <img
+                src="드론메인.png"
+                alt="KDRONE26 한국드론청소 드론청소 작업 이미지"
+                class="hero-image">
         </div>
 
     </div>
 </section>
 
-<section class="why">
-    <h2>청소드론 작업은 현장 확인이 먼저입니다</h2>
+<!-- 핵심 안내 -->
 
-    <div class="why-box">
-        <h3>현장에 맞는 청소방법 확인</h3>
-        <p>모든 건물이 같은 조건을 가지고 있는 것은 아닙니다. 건물 높이와 외벽 재질, 오염 상태, 주변 환경 등을 확인한 후 작업 방법을 검토합니다.</p>
+<div class="info-strip">
+    <div class="info-strip-inner">
+
+        <div class="info-item">
+            <strong>현장 맞춤형 작업 검토</strong>
+            <span>건물 높이와 외벽 상태, 주변 환경 확인</span>
+        </div>
+
+        <div class="info-item">
+            <strong>필요한 구간 집중청소</strong>
+            <span>건물 전체부터 특정 구간까지 상담</span>
+        </div>
+
+        <div class="info-item">
+            <strong>전국 출장 상담</strong>
+            <span>지역과 현장 조건에 따른 작업 상담</span>
+        </div>
+
     </div>
+</div>
 
-    <div class="why-box">
-        <h3>필요한 곳만 집중청소</h3>
-        <p>건물 전체를 청소해야 하는 경우뿐만 아니라 오염이 심한 특정 구간만 선택하는 부분청소 방식도 상담할 수 있습니다.</p>
-    </div>
+<!-- 회사소개 -->
 
-    <div class="why-box">
-        <h3>사람이 접근하기 어려운 위치</h3>
-        <p>높은 외벽, 고층 유리창, 높은 위치의 간판이나 시설물처럼 사람이 직접 접근하기 어려운 현장의 청소 방법을 검토합니다.</p>
-    </div>
+<section id="about" class="content-section about-section">
+    <div class="container">
 
-    <div class="why-box">
-        <h3>작업 전 주변 환경 확인</h3>
-        <p>청소 대상 주변의 건물과 도로, 전선 및 장애물 등 현장 조건을 확인하고 안전과 작업 가능 여부를 함께 검토합니다.</p>
-    </div>
-</section>
+        <div class="about-layout">
 
-<section id="work">
-    <h2>드론청소 작업분야</h2>
+            <div>
+                <span class="section-label">ABOUT KDRONE26</span>
+                <h2 class="about-title">
+                    기술을 활용한 청소,<br>
+                    <span>현장 중심의 전문 서비스</span>
+                </h2>
+            </div>
 
-    <div class="work-list">
-        <p>건물 외벽 및 구조물 청소</p>
-        <p>아파트 및 상가 외벽청소</p>
-        <p>태양광패널 및 태양광발전설비 청소</p>
-        <p>고층 유리창 및 외부 유리면 청소</p>
-        <p>높은 위치의 간판 및 시설물 청소</p>
-        <p>건물 특정 구간 부분청소</p>
-        <p>공장 및 창고 시설물 청소</p>
-        <p>전원주택 및 주택 외벽청소</p>
-        <p>축사 및 양계장 태양광패널 청소</p>
-        <p>사람이 접근하기 어려운 높은 위치의 청소</p>
-    </div>
-</section>
+            <div class="about-text">
+                <p>
+                    KDRONE26 · 한국드론청소는 건물 외벽청소,
+                    태양광패널청소, 유리창청소, 간판청소 및 부분청소를
+                    상담하는 드론청소 전문업체입니다.
+                </p>
 
-<section id="area">
-    <h2>전국 드론청소 출장지역</h2>
+                <p>
+                    높은 건물 외벽이나 고층 유리창, 높은 위치의 시설물처럼
+                    사람이 직접 접근하기 어려운 현장을 확인하고
+                    건물 높이와 주변 환경, 오염 상태 등을 고려하여
+                    적합한 청소 방법을 제안합니다.
+                </p>
 
-    <div class="region-area">
-        <h3>수도권</h3>
-        <p>
-            <a href="seoul.html">서울</a> ·
-            <a href="gyeonggi.html">경기도</a> ·
-            <a href="goyang.html">고양</a> ·
-            <a href="paju.html">파주</a> ·
-            <a href="gimpo.html">김포</a> ·
-            <a href="guri.html">구리</a> ·
-            <a href="namyangju.html">남양주</a> ·
-            <a href="suwon.html">수원</a>
-        </p>
-    </div>
+                <p>
+                    건물 전체 청소뿐만 아니라 오염이 발생한 특정 구간만
+                    선택하는 <strong>부분청소</strong>도 상담할 수 있습니다.
+                </p>
+            </div>
 
-    <div class="region-area">
-        <h3>강원권</h3>
-        <p>강원도 전 지역 드론청소 출장 상담</p>
-    </div>
+        </div>
 
-    <div class="region-area">
-        <h3>충청권</h3>
-        <p><a href="chungcheong.html">충남 · 충북 · 대전 · 세종</a></p>
-    </div>
-
-    <div class="region-area">
-        <h3>전라권</h3>
-        <p>전북 · 전남 · 광주 전 지역</p>
-    </div>
-
-    <div class="region-area">
-        <h3>경상권</h3>
-        <p>경북 · 경남 · 부산 · 대구 · 울산 전 지역</p>
-    </div>
-
-    <div class="region-area">
-        <h3>제주권</h3>
-        <p>제주도 전 지역 출장 상담</p>
-    </div>
-
-    <div class="region-area">
-        <h3>전국 출장</h3>
-        <p>서울 · 경기 · 인천을 비롯하여 전국 어디든 현장 조건에 따라 드론청소 출장 상담이 가능합니다.</p>
     </div>
 </section>
 
-<section id="faq">
-    <h2>드론청소 자주 묻는 질문</h2>
+<!-- 드론청소 안내 -->
 
-    <div class="faq">
-        <strong>Q. 어떤 곳을 청소할 수 있나요?</strong>
-        <p>건물 외벽, 태양광패널, 유리창, 간판, 시설물 및 특정 오염구간 등의 청소 가능 여부를 상담할 수 있습니다.</p>
-    </div>
+<section id="drone" class="content-section drone-section">
+    <div class="container">
 
-    <div class="faq">
-        <strong>Q. 건물 일부만 청소할 수 있나요?</strong>
-        <p>가능합니다. 건물 전체가 아닌 오염된 특정 구간을 선택하여 부분청소 방식으로 상담할 수 있습니다.</p>
-    </div>
+        <div class="section-heading">
+            <span class="section-label">DRONE CLEANING</span>
+            <h2>드론청소란 무엇인가</h2>
+            <p>
+                청소용 드론을 활용하여 높은 위치의 외벽과 시설물을 관리하는 새로운 청소 방식입니다.
+            </p>
+        </div>
 
-    <div class="faq">
-        <strong>Q. 태양광패널도 청소할 수 있나요?</strong>
-        <p>태양광패널의 설치 위치와 높이, 주변 환경 및 오염 상태 등을 확인한 후 작업 가능 여부를 상담합니다.</p>
-    </div>
+        <div class="drone-intro">
 
-    <div class="faq">
-        <strong>Q. 사람이 접근하기 어려운 높은 곳도 가능한가요?</strong>
-        <p>높은 외벽이나 고층 유리창, 높은 위치의 시설물 등은 현장 조건을 확인한 후 드론을 활용한 청소 가능 여부를 검토합니다.</p>
-    </div>
+            <div>
+                <p>
+                    드론청소는 청소용 드론과 고압 세척 장비 등을 활용하여
+                    사람이 직접 접근하기 어려운 높은 위치의 외벽과 시설물을
+                    청소하는 방식입니다.
+                </p>
 
-    <div class="faq">
-        <strong>Q. 전국 출장도 가능한가요?</strong>
-        <p>네. 서울·경기·인천을 비롯하여 전국 지역 출장 상담이 가능합니다.</p>
-    </div>
+                <p>
+                    고층 건물 외벽, 유리창, 태양광패널, 간판 및 각종 시설물 등
+                    현장 조건에 따라 다양한 청소 방법을 검토할 수 있습니다.
+                </p>
 
-    <div class="faq">
-        <strong>Q. 견적은 어떻게 받나요?</strong>
-        <p>청소할 장소의 위치와 현장 사진, 청소가 필요한 범위를 보내주시면 보다 정확한 상담이 가능합니다.</p>
+                <p>
+                    KDRONE26은 건물 높이와 외벽 재질, 오염 상태 및 주변 환경 등을
+                    확인하여 현장에 적합한 작업 방법을 상담합니다.
+                </p>
+
+                <p>
+                    실제 작업 사례와 드론청소 관련 정보는
+                    <a href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">KDRONE26 네이버 블로그</a>에서 확인할 수 있습니다.
+                </p>
+            </div>
+
+            <div class="drone-note">
+                <strong>모든 현장에 동일한 방식이 적용되지는 않습니다.</strong>
+                <p>
+                    건물 구조와 높이, 외벽 재질, 오염 정도, 주변 장애물 및
+                    작업 환경에 따라 드론 활용 가능 여부와 세척 방법이 달라집니다.
+                    작업 전 현장 확인과 작업 가능 여부 검토가 필요합니다.
+                </p>
+            </div>
+
+        </div>
+
     </div>
 </section>
 
-<section id="contact" class="contact">
-    <h2>드론청소 문의</h2>
+<!-- 서비스 -->
+
+<section id="service" class="content-section service-section">
+    <div class="container">
+
+        <div class="section-heading center">
+            <span class="section-label">OUR SERVICES</span>
+            <h2>주요 서비스 분야</h2>
+            <p>
+                건물과 시설물의 특성에 맞춰 청소 대상과 작업 범위를 검토합니다.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <a class="service-card" href="exterior-cleaning.html">
+                <span class="service-number">SERVICE 01</span>
+                <h3>건물 외벽청소</h3>
+                <p>
+                    아파트, 상가, 공장, 창고 및 각종 건물 외벽의
+                    먼지와 오염물을 현장 조건에 맞춰 청소 방법을 상담합니다.
+                </p>
+                <span class="service-more">서비스 자세히 보기 →</span>
+            </a>
+
+            <a class="service-card" href="solar-cleaning.html">
+                <span class="service-number">SERVICE 02</span>
+                <h3>태양광패널청소</h3>
+                <p>
+                    공장, 창고, 축사, 주택 등에 설치된 태양광패널의
+                    먼지와 오염물 관리 및 청소 방법을 상담합니다.
+                </p>
+                <span class="service-more">서비스 자세히 보기 →</span>
+            </a>
+
+            <div class="service-card">
+                <span class="service-number">SERVICE 03</span>
+                <h3>유리창청소</h3>
+                <p>
+                    고층 건물 외부 유리창 등 사람이 직접 접근하기 어려운
+                    유리면의 청소 가능 여부와 작업 방법을 상담합니다.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">SERVICE 04</span>
+                <h3>간판·시설물청소</h3>
+                <p>
+                    높은 위치에 설치된 건물 외부 간판과 각종 시설물의
+                    오염 상태를 확인하고 청소 방법을 검토합니다.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">SERVICE 05</span>
+                <h3>부분청소</h3>
+                <p>
+                    건물 전체가 아닌 오염이 발생한 특정 구간을 선택하여
+                    필요한 부분만 집중적으로 청소하는 방법을 상담합니다.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <span class="service-number">SERVICE 06</span>
+                <h3>공장·창고 청소</h3>
+                <p>
+                    공장과 창고의 외벽 및 시설물, 태양광발전설비 등
+                    높은 위치의 청소 작업을 상담합니다.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- 작업 절차 -->
+
+<section id="process" class="content-section process-section">
+    <div class="container">
+
+        <div class="section-heading center">
+            <span class="section-label">WORK PROCESS</span>
+            <h2>체계적인 작업 검토 절차</h2>
+            <p>
+                현장 조건을 확인하고 작업 가능 여부와 방법을 단계별로 검토합니다.
+            </p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card">
+                <span class="process-step">STEP 01</span>
+                <h3>상담 및 자료 확인</h3>
+                <p>
+                    작업 장소, 건물 높이, 청소 대상과 현장 사진 등
+                    기본 정보를 확인합니다.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <span class="process-step">STEP 02</span>
+                <h3>현장 조건 검토</h3>
+                <p>
+                    외벽 재질, 오염 상태, 주변 장애물과
+                    작업 환경을 확인합니다.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <span class="process-step">STEP 03</span>
+                <h3>작업 방법 및 견적</h3>
+                <p>
+                    작업 범위와 현장 조건을 고려하여
+                    적합한 작업 방법과 견적을 안내합니다.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <span class="process-step">STEP 04</span>
+                <h3>작업 및 현장 확인</h3>
+                <p>
+                    작업 조건과 안전 사항을 확인한 후
+                    협의된 범위에 따라 작업을 진행합니다.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- 작업 분야 -->
+
+<section id="work" class="content-section work-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">APPLICATION AREAS</span>
+            <h2>드론청소 작업 분야</h2>
+            <p>
+                다양한 건축물과 시설물의 외부 청소 및 유지관리 작업을 상담합니다.
+            </p>
+        </div>
+
+        <div class="work-list">
+            <p>건물 외벽 및 구조물 청소</p>
+            <p>아파트 및 상가 외벽청소</p>
+            <p>태양광패널 및 태양광발전설비 청소</p>
+            <p>고층 유리창 및 외부 유리면 청소</p>
+            <p>높은 위치의 간판 및 시설물 청소</p>
+            <p>건물 특정 구간 부분청소</p>
+            <p>공장 및 창고 시설물 청소</p>
+            <p>전원주택 및 주택 외벽청소</p>
+            <p>축사 및 양계장 태양광패널 청소</p>
+            <p>사람이 접근하기 어려운 높은 위치의 청소</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 출장 지역 -->
+
+<section id="area" class="content-section area-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">SERVICE AREA</span>
+            <h2>전국 드론청소 출장지역</h2>
+            <p>
+                수도권을 비롯하여 전국 각 지역의 현장 조건에 따라 출장 상담을 진행합니다.
+            </p>
+        </div>
+
+        <div class="region-grid">
+
+            <div class="region-card">
+                <h3>수도권</h3>
+                <p>
+                    <a href="seoul.html">서울</a> ·
+                    <a href="gyeonggi.html">경기도</a> ·
+                    <a href="goyang.html">고양</a> ·
+                    <a href="paju.html">파주</a> ·
+                    <a href="gimpo.html">김포</a> ·
+                    <a href="guri.html">구리</a> ·
+                    <a href="namyangju.html">남양주</a> ·
+                    <a href="suwon.html">수원</a>
+                </p>
+            </div>
+
+            <div class="region-card">
+                <h3>강원권</h3>
+                <p>강원도 전 지역 드론청소 출장 상담</p>
+            </div>
+
+            <div class="region-card">
+                <h3>충청권</h3>
+                <p>
+                    <a href="chungcheong.html">충남 · 충북 · 대전 · 세종</a>
+                </p>
+            </div>
+
+            <div class="region-card">
+                <h3>전라권</h3>
+                <p>전북 · 전남 · 광주 전 지역</p>
+            </div>
+
+            <div class="region-card">
+                <h3>경상권</h3>
+                <p>경북 · 경남 · 부산 · 대구 · 울산 전 지역</p>
+            </div>
+
+            <div class="region-card">
+                <h3>제주권</h3>
+                <p>제주도 전 지역 출장 상담</p>
+            </div>
+
+            <div class="region-card region-wide">
+                <h3>전국 출장 상담</h3>
+                <p>
+                    서울 · 경기 · 인천을 비롯하여 전국 어디든
+                    현장 조건에 따라 드론청소 출장 상담이 가능합니다.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- FAQ -->
+
+<section id="faq" class="content-section faq-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">CUSTOMER SUPPORT</span>
+            <h2>자주 묻는 질문</h2>
+            <p>드론청소 상담 전 자주 문의하시는 내용을 안내합니다.</p>
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq">
+                <strong>Q. 어떤 곳을 청소할 수 있나요?</strong>
+                <p>
+                    건물 외벽, 태양광패널, 유리창, 간판, 시설물 및
+                    특정 오염구간 등의 청소 가능 여부를 상담할 수 있습니다.
+                </p>
+            </div>
+
+            <div class="faq">
+                <strong>Q. 건물 일부만 청소할 수 있나요?</strong>
+                <p>
+                    가능합니다. 건물 전체가 아닌 오염된 특정 구간을 선택하여
+                    부분청소 방식으로 상담할 수 있습니다.
+                </p>
+            </div>
+
+            <div class="faq">
+                <strong>Q. 태양광패널도 청소할 수 있나요?</strong>
+                <p>
+                    태양광패널의 설치 위치와 높이, 주변 환경 및 오염 상태 등을
+                    확인한 후 작업 가능 여부를 상담합니다.
+                </p>
+            </div>
+
+            <div class="faq">
+                <strong>Q. 사람이 접근하기 어려운 높은 곳도 가능한가요?</strong>
+                <p>
+                    높은 외벽이나 고층 유리창, 높은 위치의 시설물 등은
+                    현장 조건을 확인한 후 드론을 활용한 청소 가능 여부를 검토합니다.
+                </p>
+            </div>
+
+            <div class="faq">
+                <strong>Q. 전국 출장도 가능한가요?</strong>
+                <p>
+                    서울·경기·인천을 비롯하여 전국 지역 출장 상담이 가능합니다.
+                </p>
+            </div>
+
+            <div class="faq">
+                <strong>Q. 견적은 어떻게 받나요?</strong>
+                <p>
+                    청소할 장소의 위치와 현장 사진, 청소가 필요한 범위를 보내주시면
+                    보다 정확한 상담이 가능합니다.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- 상담 문의 -->
+
+<section id="contact" class="contact-section">
+
+    <span class="section-label">CONTACT KDRONE26</span>
+
+    <h2>드론청소 상담 및 견적 문의</h2>
 
     <p>건물 외벽청소 · 태양광패널청소 · 유리창청소</p>
-    <p>간판청소 · 부분청소 · 시설물청소 · 물청소</p>
-    <p><strong>전국 출장 상담</strong></p>
+    <p>간판청소 · 부분청소 · 시설물청소· 물청소</p>
+    <p>현장 조건을 확인한 후 작업 가능 여부와 방법을 안내합니다.</p>
 
-    <a class="phone" href="tel:01090918826">010-9091-8826</a>
+    <a class="contact-phone" href="tel:01090918826">010-9091-8826</a>
 
-    <div class="button-area">
-        <a class="call-button" href="tel:01090918826">전화 상담하기</a>
-        <a class="sms-button" href="sms:01090918826">문자 상담하기</a>
-        <a class="kakao-button" href="https://pf.kakao.com/_MxlrZX/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
-        <a class="blog-button" href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
+    <div class="contact-actions">
+        <a class="btn btn-primary" href="tel:01090918826">전화 상담하기</a>
+        <a class="btn btn-outline" href="sms:01090918826">문자 상담하기</a>
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_MxlrZX/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
+        <a class="btn btn-outline" href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
     </div>
+
 </section>
 
+</main>
+
+<!-- 푸터 -->
+
 <footer>
-    <div class="footer-logo">
-        <span class="k">K</span><span class="drone">DRONE</span><span class="number">26</span>
-    </div>
+    <div class="footer-inner">
 
-    <div class="footer-slogan">
-        이륙하는 순간 깨끗함이 시작된다.
-    </div>
+        <div class="footer-brand">
+            <div class="logo">
+                <span class="k">K</span><span class="drone">DRONE</span><span class="number">26</span>
+            </div>
+            <div class="brand-sub">한국드론청소</div>
+            <div class="footer-slogan">
+                이륙하는 순간 깨끗함이 시작된다.
+            </div>
+        </div>
 
-    <div class="footer-info">
-        <strong>KDRONE26 · 한국드론청소</strong><br>
-        대표: 김광연 | 사업자번호: 309-40-01359
+        <div class="footer-info">
+            <strong>KDRONE26 · 한국드론청소</strong><br>
+            대표: 김광연<br>
+            사업자번호: 309-40-01359
+        </div>
+
     </div>
 </footer>
 
