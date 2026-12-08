@@ -382,7 +382,21 @@
       transform:translateY(-3px)
     }
 
-    .service-icon{font-size:27px}
+    .service-icon{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:42px;
+      height:42px;
+      font-size:30px;
+      line-height:1
+    }
+
+    .service-icon svg{
+      display:block;
+      width:38px;
+      height:38px
+    }
 
     .service-card h3{
       font-size:20px;
@@ -477,11 +491,7 @@
       border-bottom:1px solid var(--line)
     }
 
-    /* 태양광 작업사례 갤러리 */
-
-    .solar-gallery-section{
-      background:var(--paper)
-    }
+    .solar-gallery-section{background:var(--paper)}
 
     .solar-gallery-intro{
       color:var(--muted);
@@ -511,9 +521,7 @@
       background:#e8eef5
     }
 
-    .solar-photo-caption{
-      padding:18px 20px
-    }
+    .solar-photo-caption{padding:18px 20px}
 
     .solar-photo-caption h3{
       color:var(--navy);
@@ -769,7 +777,7 @@
         <a class="btn btn-outline" href="https://m.blog.naver.com/kdrone26" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
       </div>
 
-      <p class="hero-note">전국 출장 상담</p>
+      <p class="hero-note">전국 출장 가능</p>
     </div>
   </header>
 
@@ -803,7 +811,7 @@
           </p>
           <p>
             KDRONE26은 건물 외벽청소, 태양광패널청소, 유리창청소,
-            간판 및 시설물청소, 부분청소를 상담하는 드론청소 전문업체입니다.
+            간판 및 시설물청소, 부분청소, 물청소를 상담하는 드론청소 전문업체입니다.
           </p>
           <p>
             건물 전체 청소뿐 아니라 오염이 발생한 특정 구간만 선택하는 부분청소도 상담할 수 있습니다.
@@ -828,47 +836,57 @@
       <p class="lead">청소 대상과 현장 환경에 따라 드론 활용 가능 여부 및 세척 방식을 검토합니다.</p>
 
       <div class="service-grid">
+
         <a class="service-card" href="/exterior-cleaning.html">
-          <span class="service-icon">🏢</span>
+          <span class="service-icon" aria-hidden="true">🏙️</span>
           <h3>건물 외벽청소</h3>
           <p>아파트, 상가, 빌딩, 공장 및 창고 외벽의 오염 상태와 작업 환경을 확인하고 청소 방법을 상담합니다.</p>
           <span class="more">외벽청소 자세히 보기 →</span>
         </a>
 
         <a class="service-card" href="/solar-cleaning.html">
-          <span class="service-icon">☀️</span>
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img" aria-label="태양광 패널 아이콘">
+              <path d="M29 5a13 13 0 0 1 13 13" fill="none" stroke="#f5a623" stroke-width="3" stroke-linecap="round"/>
+              <path d="M29 1v5M42 18h5M38 8l4-4" fill="none" stroke="#f5a623" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M7 17h31l-5 21H3z" fill="#0876d8" stroke="#075da9" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M17 17l-3 21M27 17l-1 21M5 27h29M4 33h28" fill="none" stroke="#d9efff" stroke-width="1.7"/>
+              <path d="M17 38l-2 6M27 38l2 6M11 44h23" fill="none" stroke="#075da9" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
           <h3>태양광패널청소</h3>
           <p>공장, 창고, 축사 및 주택 등에 설치된 태양광패널의 오염과 설치 환경을 확인해 청소 방법을 검토합니다.</p>
           <span class="more">태양광청소 자세히 보기 →</span>
         </a>
 
         <a class="service-card" href="/exterior-cleaning.html">
-          <span class="service-icon">🪟</span>
+          <span class="service-icon" aria-hidden="true">💎</span>
           <h3>고층 유리창청소</h3>
           <p>고층 건물 외부 유리면의 위치, 재질, 주변 장애물 등을 확인하고 작업 가능 여부를 상담합니다.</p>
           <span class="more">서비스 상담하기 →</span>
         </a>
 
         <a class="service-card" href="/exterior-cleaning.html">
-          <span class="service-icon">🪧</span>
+          <span class="service-icon" aria-hidden="true">📡</span>
           <h3>간판·시설물청소</h3>
           <p>높은 위치에 설치된 간판과 건물 외부 시설물의 오염 상태 및 접근 환경을 확인합니다.</p>
           <span class="more">서비스 상담하기 →</span>
         </a>
 
         <a class="service-card" href="#contact">
-          <span class="service-icon">✦</span>
+          <span class="service-icon" aria-hidden="true">🎯</span>
           <h3>건물 부분청소</h3>
           <p>건물 전체가 아닌 오염이 집중된 특정 구간을 대상으로 작업 범위와 방법을 상담합니다.</p>
           <span class="more">부분청소 상담하기 →</span>
         </a>
 
         <a class="service-card" href="#contact">
-          <span class="service-icon">🏭</span>
+          <span class="service-icon" aria-hidden="true">🏭</span>
           <h3>공장·창고 청소</h3>
           <p>산업시설 외벽, 높은 위치의 시설물 및 태양광 설비 등 현장별 청소 조건을 검토합니다.</p>
           <span class="more">현장 상담하기 →</span>
         </a>
+
       </div>
     </section>
 
@@ -945,8 +963,6 @@
         <p>✓ 사람이 접근하기 어려운 높은 위치의 청소 검토</p>
       </div>
     </section>
-
-    <!-- 태양광 실제 작업사진 갤러리 -->
 
     <section id="solar-gallery" class="solar-gallery-section">
       <div class="section">
