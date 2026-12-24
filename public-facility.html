@@ -36,7 +36,9 @@ main{max-width:1180px;margin:0 auto;padding:65px 24px}
 .gallery-title p{font-size:13px;color:#777}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .photo{background:#fff;border:1px solid #e8e8e8;overflow:hidden;cursor:zoom-in}
-.photo img{width:100%;height:245px;object-fit:cover;display:block;transition:transform .3s}
+.photo img{width:100%;height:245px;object-fit:contain;display:block;transition:transform .3s;background:#f1f1f1}
+.photo img.rotate-180{transform:rotate(180deg)}
+.photo img.rotate-90{width:245px;height:100%;min-height:245px;max-width:100%;margin:auto;transform:rotate(90deg)}
 .photo:hover img{transform:scale(1.035)}
 .caption{padding:13px 15px}
 .caption small{font-size:11px;color:#0066cc;font-weight:800;letter-spacing:1px}
@@ -92,8 +94,8 @@ footer strong{color:#fff;font-size:18px}
 <article class="photo" onclick="openPhoto('images/public-facility-01%20(5).jpg')"><img loading="lazy" src="images/public-facility-01%20(5).jpg" alt="부산 어린이VR 재난안전체험교육장 시설 외벽 및 상부 전경"><div class="caption"><small>PROJECT PHOTO 05</small><h3>시설 외벽 및 상부 전경</h3></div></article>
 <article class="photo" onclick="openPhoto('images/public-facility-01%20(6).jpg')"><img loading="lazy" src="images/public-facility-01%20(6).jpg" alt="부산 어린이VR 재난안전체험교육장 건물 출입구 전경"><div class="caption"><small>PROJECT PHOTO 06</small><h3>건물 출입구 전경</h3></div></article>
 <article class="photo" onclick="openPhoto('images/public-facility-01%20(7).jpg')"><img loading="lazy" src="images/public-facility-01%20(7).jpg" alt="부산 어린이VR 재난안전체험교육장 측면 벽면 및 작업 장비"><div class="caption"><small>PROJECT PHOTO 07</small><h3>측면 벽면 및 작업 장비</h3></div></article>
-<article class="photo" onclick="openPhoto('images/public-facility-01%20(8).jpg')"><img loading="lazy" src="images/public-facility-01%20(8).jpg" alt="부산 어린이VR 재난안전체험교육장 건물 측면 외벽"><div class="caption"><small>PROJECT PHOTO 08</small><h3>건물 측면 외벽</h3></div></article>
-<article class="photo" onclick="openPhoto('images/public-facility-01%20(9).jpg')"><img loading="lazy" src="images/public-facility-01%20(9).jpg" alt="부산 어린이VR 재난안전체험교육장 출입구 주변 시설"><div class="caption"><small>PROJECT PHOTO 09</small><h3>출입구 주변 시설</h3></div></article>
+<article class="photo" onclick="openPhoto('images/public-facility-01%20(8).jpg',8)"><img loading="lazy" class="rotate-180" src="images/public-facility-01%20(8).jpg" alt="부산 어린이VR 재난안전체험교육장 건물 측면 외벽"><div class="caption"><small>PROJECT PHOTO 08</small><h3>건물 측면 외벽</h3></div></article>
+<article class="photo" onclick="openPhoto('images/public-facility-01%20(9).jpg',9)"><img loading="lazy" class="rotate-90" src="images/public-facility-01%20(9).jpg" alt="부산 어린이VR 재난안전체험교육장 출입구 주변 시설"><div class="caption"><small>PROJECT PHOTO 09</small><h3>출입구 주변 시설</h3></div></article>
 <article class="photo" onclick="openPhoto('images/public-facility-01%20(10).jpg')"><img loading="lazy" src="images/public-facility-01%20(10).jpg" alt="부산 어린이VR 재난안전체험교육장 외벽 하부 및 바닥 주변"><div class="caption"><small>PROJECT PHOTO 10</small><h3>외벽 하부 및 바닥 주변</h3></div></article>
 <article class="photo" onclick="openPhoto('images/public-facility-01%20(11).jpg')"><img loading="lazy" src="images/public-facility-01%20(11).jpg" alt="부산 어린이VR 재난안전체험교육장 건물 정면 전경"><div class="caption"><small>PROJECT PHOTO 11</small><h3>건물 정면 전경</h3></div></article>
 <article class="photo" onclick="openPhoto('images/public-facility-01%20(12).jpg')"><img loading="lazy" src="images/public-facility-01%20(12).jpg" alt="부산 어린이VR 재난안전체험교육장 출입구 정면 전경"><div class="caption"><small>PROJECT PHOTO 12</small><h3>출입구 정면 전경</h3></div></article>
@@ -119,7 +121,7 @@ footer strong{color:#fff;font-size:18px}
 <footer><strong>KDRONE26 · 한국드론청소</strong><p>이륙하는 순간 깨끗함이 시작된다.</p><p>대표: 김광연</p><p>© KDRONE26. All Rights Reserved.</p></footer>
 <div id="lightbox" onclick="closePhoto()"><button aria-label="닫기" onclick="closePhoto()">×</button><img id="lightbox-image" alt="확대된 작업 사진"></div>
 <script>
-function openPhoto(src){const box=document.getElementById('lightbox');document.getElementById('lightbox-image').src=src;box.classList.add('open')}
+function openPhoto(src,n){const box=document.getElementById('lightbox');const img=document.getElementById('lightbox-image');img.src=src;img.style.transform=n===8?'rotate(180deg)':n===9?'rotate(90deg)':'none';img.style.maxWidth=n===9?'86vh':'92vw';img.style.maxHeight=n===9?'92vw':'86vh';box.classList.add('open')}
 function closePhoto(){document.getElementById('lightbox').classList.remove('open')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
 </script>
