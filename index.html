@@ -10,8 +10,8 @@
 
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="author" content="KDRONE26 · 한국드론청소">
-  <meta name="description" content="KDRONE26 한국드론청소 전문업체. 청소드론을 활용한 건물 외벽청소, 태양광패널청소, 고층 유리창·간판·시설물 및 부분청소. 현장 조건을 확인하고 전국 출장 상담을 제공합니다.">
-  <meta name="keywords" content="드론청소, 드론청소업체, 한국드론청소, KDRONE26, 건물외벽청소, 태양광패널청소, 유리창청소, 간판청소, 부분청소">
+  <meta name="description" content="KDRONE26 한국드론청소 전문업체. 청소드론을 활용한 건물 외벽청소, 태양광패널청소, 고층 유리창·간판·시설물 및 부분청소. 공공기관 실제 작업사례와 전국 출장 상담을 제공합니다.">
+  <meta name="keywords" content="드론청소, 드론청소업체, 한국드론청소, KDRONE26, 건물외벽청소, 태양광패널청소, 유리창청소, 간판청소, 공공기관청소, 부분청소">
 
   <link rel="canonical" href="https://kdrone26.github.io/">
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -22,7 +22,7 @@
 
   <meta property="og:site_name" content="KDRONE26 · 한국드론청소">
   <meta property="og:title" content="KDRONE26 | 드론청소 전문업체 · 건물 외벽·태양광패널 청소">
-  <meta property="og:description" content="건물 외벽·태양광패널·유리창·간판·부분청소. 현장 조건에 맞는 드론청소 솔루션과 전국 출장 상담.">
+  <meta property="og:description" content="건물 외벽·태양광패널·유리창·간판·부분청소. 공공기관 실제 작업사례와 전국 출장 상담.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kdrone26.github.io/">
   <meta property="og:locale" content="ko_KR">
@@ -50,7 +50,7 @@
         "@id":"https://kdrone26.github.io/#webpage",
         "url":"https://kdrone26.github.io/",
         "name":"KDRONE26 드론청소 전문업체",
-        "description":"건물 외벽청소, 태양광패널청소, 유리창청소, 물청소, 간판·시설물청소 및 부분청소를 상담하는 드론청소 전문업체입니다.",
+        "description":"건물 외벽청소, 태양광패널청소, 유리창청소, 공공기관 청소 작업사례 및 부분청소를 상담하는 드론청소 전문업체입니다.",
         "isPartOf":{"@id":"https://kdrone26.github.io/#website"},
         "inLanguage":"ko-KR",
         "about":{"@id":"https://kdrone26.github.io/#business"}
@@ -61,9 +61,9 @@
         "name":"KDRONE26 · 한국드론청소",
         "url":"https://kdrone26.github.io/",
         "telephone":"+82-10-9091-8826",
-        "description":"청소드론을 활용한 건물 외벽청소, 태양광패널청소, 유리창청소, 간판·시설물청소 및 부분청소, 물청소, 상담",
+        "description":"청소드론을 활용한 건물 외벽청소, 태양광패널청소, 유리창청소, 간판·시설물청소 및 부분청소",
         "areaServed":{"@type":"Country","name":"대한민국"},
-        "knowsAbout":["드론청소","건물 외벽청소","태양광패널청소","유리창청소","간판청소","부분청소","물청소"],
+        "knowsAbout":["드론청소","건물 외벽청소","태양광패널청소","유리창청소","공공기관 청소","간판청소","부분청소"],
         "sameAs":["https://m.blog.naver.com/kdrone26","https://pf.kakao.com/_MxlrZX/chat"]
       }
     ]
@@ -100,6 +100,8 @@
       background:#fff;
       word-break:keep-all
     }
+
+    body.lightbox-open{overflow:hidden}
 
     a{color:inherit}
 
@@ -544,6 +546,154 @@
       font-size:14px
     }
 
+    /* 공공기관 작업사례 갤러리 */
+    .public-gallery-section{
+      background:#fff
+    }
+
+    .public-gallery-intro{
+      color:var(--muted);
+      font-size:16px;
+      margin:-8px 0 28px;
+      max-width:900px
+    }
+
+    .public-gallery{
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:16px
+    }
+
+    .public-photo-card{
+      margin:0;
+      min-width:0;
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 5px 18px rgba(7,26,53,.06);
+      transition:transform .2s,box-shadow .2s
+    }
+
+    .public-photo-card:hover{
+      transform:translateY(-3px);
+      box-shadow:0 10px 24px rgba(7,26,53,.12)
+    }
+
+    .public-photo-button{
+      display:block;
+      width:100%;
+      padding:0;
+      border:0;
+      background:#f1f4f8;
+      cursor:zoom-in
+    }
+
+    .public-photo-button img{
+      display:block;
+      width:100%;
+      height:auto;
+      object-fit:contain
+    }
+
+    .public-photo-card figcaption{
+      padding:10px 12px;
+      color:#526176;
+      font-size:13px;
+      font-weight:700;
+      text-align:center
+    }
+
+    .public-gallery-note{
+      margin-top:24px;
+      padding:20px 22px;
+      background:var(--paper);
+      border-left:4px solid var(--blue);
+      color:#34465d;
+      font-size:14px
+    }
+
+    .public-gallery-contact{
+      margin-top:22px;
+      text-align:center
+    }
+
+    /* 사진 확대 보기 */
+    .photo-lightbox{
+      display:none;
+      position:fixed;
+      inset:0;
+      z-index:1000;
+      background:rgba(0,0,0,.93);
+      align-items:center;
+      justify-content:center;
+      padding:65px 70px 45px
+    }
+
+    .photo-lightbox.active{display:flex}
+
+    .lightbox-image{
+      display:block;
+      max-width:100%;
+      max-height:100%;
+      width:auto;
+      height:auto;
+      object-fit:contain;
+      border-radius:4px
+    }
+
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next{
+      position:absolute;
+      border:0;
+      color:#fff;
+      background:rgba(255,255,255,.16);
+      cursor:pointer;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:50%;
+      transition:background .2s
+    }
+
+    .lightbox-close:hover,
+    .lightbox-prev:hover,
+    .lightbox-next:hover{
+      background:rgba(255,255,255,.32)
+    }
+
+    .lightbox-close{
+      top:15px;
+      right:20px;
+      width:46px;
+      height:46px;
+      font-size:30px
+    }
+
+    .lightbox-prev,
+    .lightbox-next{
+      top:50%;
+      transform:translateY(-50%);
+      width:48px;
+      height:48px;
+      font-size:30px
+    }
+
+    .lightbox-prev{left:15px}
+    .lightbox-next{right:15px}
+
+    .lightbox-counter{
+      position:absolute;
+      bottom:15px;
+      left:0;
+      right:0;
+      color:#fff;
+      text-align:center;
+      font-size:14px;
+      letter-spacing:1px
+    }
+
     .region-wrap{background:var(--paper)}
 
     .region-grid{
@@ -685,12 +835,17 @@
 
     .mobile-contact{display:none}
 
+    @media(max-width:1000px){
+      .public-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+    }
+
     @media(max-width:850px){
       .intro-grid{grid-template-columns:1fr}
       .service-grid{grid-template-columns:repeat(2,1fr)}
       .feature-grid{grid-template-columns:repeat(2,1fr)}
       .process{grid-template-columns:repeat(2,1fr)}
       .region-grid{grid-template-columns:repeat(2,1fr)}
+      .public-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
     }
 
     @media(max-width:600px){
@@ -710,6 +865,14 @@
       .work-list{grid-template-columns:1fr}
       .solar-gallery{grid-template-columns:1fr}
       .solar-photo-card img{height:auto;max-height:340px;object-fit:contain}
+      .public-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .public-photo-card figcaption{font-size:11px;padding:8px 5px}
+      .public-gallery-intro{font-size:14px}
+      .photo-lightbox{padding:60px 12px 55px}
+      .lightbox-prev,.lightbox-next{width:38px;height:38px;font-size:24px}
+      .lightbox-prev{left:5px}
+      .lightbox-next{right:5px}
+      .lightbox-close{top:10px;right:10px}
       .blog-box{display:block}
       .blog-box .btn{margin-top:16px;width:100%}
       .mobile-contact{
@@ -793,6 +956,7 @@
       <a href="#process">작업 절차</a>
       <a href="#work">작업 분야</a>
       <a href="#solar-gallery">태양광 작업사례</a>
+      <a href="#public-gallery">공공기관 작업사례</a>
       <a href="#area">출장 지역</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#contact">상담 문의</a>
@@ -1015,6 +1179,189 @@
       </div>
     </section>
 
+    <!-- 공공기관 실제 작업사례 갤러리 -->
+    <section id="public-gallery" class="public-gallery-section">
+      <div class="section">
+        <p class="section-kicker">PUBLIC FACILITY CLEANING PROJECT</p>
+        <h2>KDRONE26 공공기관 청소 작업사례</h2>
+
+        <p class="public-gallery-intro">
+          부산 어린이VR재난 안전 체험 교육장에서 진행한
+          KDRONE26의 실제 청소 작업 현장 사진입니다.
+          사진을 선택하면 원본 크기로 확대해서 확인할 수 있습니다.
+        </p>
+
+        <div class="public-gallery">
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="0" aria-label="작업 사진 1 크게 보기">
+              <img src="/images/public-facility-01%20(1).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 1" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 01</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="1" aria-label="작업 사진 2 크게 보기">
+              <img src="/images/public-facility-01%20(2).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 2" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 02</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="2" aria-label="작업 사진 3 크게 보기">
+              <img src="/images/public-facility-01%20(3).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 3" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 03</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="3" aria-label="작업 사진 4 크게 보기">
+              <img src="/images/public-facility-01%20(4).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 4" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 04</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="4" aria-label="작업 사진 5 크게 보기">
+              <img src="/images/public-facility-01%20(5).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 5" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 05</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="5" aria-label="작업 사진 6 크게 보기">
+              <img src="/images/public-facility-01%20(6).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 6" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 06</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="6" aria-label="작업 사진 7 크게 보기">
+              <img src="/images/public-facility-01%20(7).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 7" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 07</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="7" aria-label="작업 사진 8 크게 보기">
+              <img src="/images/public-facility-01%20(8).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 8" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 08</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="8" aria-label="작업 사진 9 크게 보기">
+              <img src="/images/public-facility-01%20(9).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 9" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 09</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="9" aria-label="작업 사진 10 크게 보기">
+              <img src="/images/public-facility-01%20(10).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 10" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 10</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="10" aria-label="작업 사진 11 크게 보기">
+              <img src="/images/public-facility-01%20(11).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 11" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 11</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="11" aria-label="작업 사진 12 크게 보기">
+              <img src="/images/public-facility-01%20(12).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 12" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 12</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="12" aria-label="작업 사진 13 크게 보기">
+              <img src="/images/public-facility-01%20(13).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 13" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 13</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="13" aria-label="작업 사진 14 크게 보기">
+              <img src="/images/public-facility-01%20(14).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 14" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 14</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="14" aria-label="작업 사진 15 크게 보기">
+              <img src="/images/public-facility-01%20(15).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 15" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 15</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="15" aria-label="작업 사진 16 크게 보기">
+              <img src="/images/public-facility-01%20(16).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 16" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 16</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="16" aria-label="작업 사진 17 크게 보기">
+              <img src="/images/public-facility-01%20(17).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 17" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 17</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="17" aria-label="작업 사진 18 크게 보기">
+              <img src="/images/public-facility-01%20(18).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 18" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 18</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="18" aria-label="작업 사진 19 크게 보기">
+              <img src="/images/public-facility-01%20(19).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 19" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 19</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="19" aria-label="작업 사진 20 크게 보기">
+              <img src="/images/public-facility-01%20(20).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 20" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 20</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="20" aria-label="작업 사진 21 크게 보기">
+              <img src="/images/public-facility-01%20(21).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 21" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 21</figcaption>
+          </figure>
+
+          <figure class="public-photo-card">
+            <button class="public-photo-button" type="button" data-photo-index="21" aria-label="작업 사진 22 크게 보기">
+              <img src="/images/public-facility-01%20(22).jpg" alt="KDRONE26 부산 어린이VR재난 안전 체험 교육장 청소 작업 사진 22" loading="lazy" decoding="async">
+            </button>
+            <figcaption>현장 작업 사진 22</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="public-gallery-note">
+          위 사진은 부산 어린이VR재난 안전 체험 교육장에서 진행한 실제 작업 현장 기록입니다.
+          KDRONE26은 현장 여건과 청소 대상에 따라 작업 범위 및 방법을 검토합니다.
+        </div>
+
+        <div class="public-gallery-contact">
+          <a class="btn btn-blue" href="https://pf.kakao.com/_MxlrZX/chat" target="_blank" rel="noopener noreferrer">
+            공공기관·시설물 청소 상담하기
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section id="area" class="region-wrap">
       <div class="section">
         <p class="section-kicker">SERVICE AREA</p>
@@ -1163,6 +1510,101 @@
     <a class="mobile-call" href="tel:01090918826">전화 상담</a>
     <a class="mobile-kakao" href="https://pf.kakao.com/_MxlrZX/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
   </div>
+
+  <!-- 사진 확대 보기 창 -->
+  <div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="공공기관 작업사진 크게 보기">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="사진 닫기">×</button>
+    <button class="lightbox-prev" id="lightboxPrev" type="button" aria-label="이전 사진">‹</button>
+    <img class="lightbox-image" id="lightboxImage" src="" alt="확대된 KDRONE26 작업 사진">
+    <button class="lightbox-next" id="lightboxNext" type="button" aria-label="다음 사진">›</button>
+    <div class="lightbox-counter" id="lightboxCounter">1 / 22</div>
+  </div>
+
+  <script>
+    (function(){
+      const lightbox = document.getElementById("photoLightbox");
+      const lightboxImage = document.getElementById("lightboxImage");
+      const counter = document.getElementById("lightboxCounter");
+      const closeButton = document.getElementById("lightboxClose");
+      const prevButton = document.getElementById("lightboxPrev");
+      const nextButton = document.getElementById("lightboxNext");
+      const photoButtons = Array.from(
+        document.querySelectorAll(".public-photo-button")
+      );
+
+      const photos = photoButtons.map(function(button){
+        return button.querySelector("img");
+      });
+
+      let currentIndex = 0;
+      let lastFocusedElement = null;
+
+      function showPhoto(index){
+        if(!photos.length) return;
+
+        currentIndex = (index + photos.length) % photos.length;
+
+        const selectedPhoto = photos[currentIndex];
+
+        lightboxImage.src = selectedPhoto.src;
+        lightboxImage.alt = selectedPhoto.alt;
+        counter.textContent = (currentIndex + 1) + " / " + photos.length;
+      }
+
+      function openLightbox(index){
+        lastFocusedElement = document.activeElement;
+        showPhoto(index);
+        lightbox.classList.add("active");
+        document.body.classList.add("lightbox-open");
+        closeButton.focus();
+      }
+
+      function closeLightbox(){
+        lightbox.classList.remove("active");
+        document.body.classList.remove("lightbox-open");
+        lightboxImage.src = "";
+
+        if(lastFocusedElement){
+          lastFocusedElement.focus();
+        }
+      }
+
+      photoButtons.forEach(function(button){
+        button.addEventListener("click",function(){
+          const index = Number(button.dataset.photoIndex);
+          openLightbox(index);
+        });
+      });
+
+      closeButton.addEventListener("click",closeLightbox);
+
+      prevButton.addEventListener("click",function(){
+        showPhoto(currentIndex - 1);
+      });
+
+      nextButton.addEventListener("click",function(){
+        showPhoto(currentIndex + 1);
+      });
+
+      lightbox.addEventListener("click",function(event){
+        if(event.target === lightbox){
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown",function(event){
+        if(!lightbox.classList.contains("active")) return;
+
+        if(event.key === "Escape"){
+          closeLightbox();
+        }else if(event.key === "ArrowLeft"){
+          showPhoto(currentIndex - 1);
+        }else if(event.key === "ArrowRight"){
+          showPhoto(currentIndex + 1);
+        }
+      });
+    })();
+  </script>
 
 </body>
 </html>
