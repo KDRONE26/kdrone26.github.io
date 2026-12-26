@@ -37,6 +37,11 @@ main{max-width:1180px;margin:0 auto;padding:65px 24px}
 .info strong{display:block;font-size:13px;color:#777;margin-bottom:4px}
 .info span{font-weight:700}
 .gallery-title{display:flex;align-items:end;justify-content:space-between;margin-bottom:20px}
+.video-section{margin:0 0 48px;background:#fff;border:1px solid #e8e8e8;padding:26px}
+.video-section h2{font-size:23px;margin-bottom:8px}
+.video-section p{font-size:14px;color:#666;margin-bottom:18px}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .gallery-title h2{font-size:23px}
 .gallery-title p{font-size:13px;color:#777}
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -83,6 +88,13 @@ footer strong{color:#fff;font-size:18px}
 <section class="info" aria-label="작업 정보">
 <div><strong>작업 분야</strong><span>태양광 패널 및 발전시설 청소</span></div>
 <div><strong>작업 방식</strong><span>청소용 드론 활용</span></div>
+</section>
+<section class="video-section" aria-label="태양광 청소 작업 영상">
+<h2>실제 태양광 청소 작업 영상</h2>
+<p>KDRONE26의 청소용 드론을 활용한 태양광 청소 작업 영상입니다.</p>
+<div class="video-frame">
+<iframe src="https://www.youtube-nocookie.com/embed/le_Hzk_GA4c" title="KDRONE26 태양광 청소 작업 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 </section>
 <div class="gallery-title">
 <h2>현장 및 작업 사진</h2>
