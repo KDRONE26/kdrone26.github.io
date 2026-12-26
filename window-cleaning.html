@@ -3,26 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>유리창 청소 작업사례 | KDRONE26 한국드론청소</title>
-<meta name="description" content="KDRONE26의 청소용 드론을 활용한 유리창 청소 작업사례와 현장 사진을 확인하세요. 전국 출장 상담.">
-<meta name="keywords" content="KDRONE26, 유리창청소, 드론유리창청소, 건물유리청소, 한국드론청소">
+<title>고층건물 유리창 세척 작업사례 | KDRONE26 한국드론청소</title>
+<meta name="description" content="KDRONE26의 청소용 드론을 활용한 고층건물 유리창 세척 작업사례. 실제 현장 사진 6장을 확인하세요. 전국 출장 상담.">
+<meta name="keywords" content="KDRONE26, 고층건물유리창세척, 드론유리창청소, 건물유리청소, 한국드론청소">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://kdrone26.github.io/window-cleaning.html">
-<meta property="og:title" content="유리창 청소 작업사례 | KDRONE26">
-<meta property="og:description" content="청소용 드론을 활용한 KDRONE26 유리창 청소 작업사례">
+<meta property="og:title" content="고층건물 유리창 세척 작업사례 | KDRONE26">
+<meta property="og:description" content="청소용 드론을 활용한 KDRONE26 고층건물 유리창 세척 현장">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kdrone26.github.io/window-cleaning.html">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Noto Sans KR','Malgun Gothic',sans-serif;color:#171717;line-height:1.7;background:#f7f8fa}
 a{text-decoration:none;color:inherit}
-header{min-height:78px;background:#fff;border-bottom:1px solid #e8e8e8;display:flex;align-items:center;justify-content:space-between;padding:10px 7%;position:sticky;top:0;z-index:10}
+header{height:78px;background:#fff;border-bottom:1px solid #e8e8e8;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;z-index:10}
 .logo{font-size:26px;font-weight:900;letter-spacing:-1px}
 .logo .k{color:#E60012}.logo .drone{color:#111}.logo .number{color:#0066CC}
 .logo small{display:block;font-size:11px;letter-spacing:3px;color:#555}
 header nav{display:flex;gap:26px;font-size:14px;font-weight:700}
 header nav a:hover{color:#0066cc}
-.hero{background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.28)),linear-gradient(135deg,#263746,#687b88);min-height:390px;color:#fff;display:flex;align-items:center;padding:65px 10%}
+.hero{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.25)),url('images/window-cleaning.jpg') center 42%/cover;min-height:390px;color:#fff;display:flex;align-items:center;padding:65px 10%}
 .hero-inner{max-width:780px}
 .eyebrow{color:#8fc7ff;font-size:13px;font-weight:800;letter-spacing:2px}
 .hero h1{font-size:38px;line-height:1.35;margin:15px 0}
@@ -38,8 +38,13 @@ main{max-width:1180px;margin:0 auto;padding:65px 24px}
 .gallery-title{display:flex;align-items:end;justify-content:space-between;margin-bottom:20px}
 .gallery-title h2{font-size:23px}
 .gallery-title p{font-size:13px;color:#777}
-.empty-gallery{background:#fff;border:1px dashed #cbd3dc;padding:55px 20px;text-align:center;color:#687381}
-.empty-gallery strong{display:block;color:#273747;font-size:18px;margin-bottom:8px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.photo{background:#fff;border:1px solid #e8e8e8;overflow:hidden;cursor:zoom-in}
+.photo img{width:100%;height:245px;object-fit:contain;display:block;transition:transform .3s;background:#f1f1f1}
+.photo:hover img{transform:scale(1.035)}
+.caption{padding:13px 15px}
+.caption small{font-size:11px;color:#0066cc;font-weight:800;letter-spacing:1px}
+.caption h3{font-size:15px;margin-top:3px}
 .notice{margin-top:38px;padding:20px 24px;background:#eef4fa;border-left:4px solid #0066cc;color:#4a5663;font-size:14px}
 .contact{background:#111;color:#fff;text-align:center;padding:55px 20px}
 .contact h2{font-size:27px;margin-bottom:8px}
@@ -48,8 +53,12 @@ main{max-width:1180px;margin:0 auto;padding:65px 24px}
 .contact a.phone{background:transparent;color:#fff;border:1px solid #777}
 footer{background:#090909;color:#aaa;padding:28px 8%;font-size:13px}
 footer strong{color:#fff;font-size:18px}
-@media(max-width:800px){header{padding:10px 5%;flex-wrap:wrap}header nav{width:100%;gap:16px;padding:10px 0;overflow-x:auto;font-size:12px}.hero{min-height:330px;padding:55px 7%}.hero h1{font-size:30px}.info{grid-template-columns:1fr}}
-@media(max-width:520px){main{padding:48px 14px}.intro h2{font-size:24px}.gallery-title{display:block}.gallery-title p{margin-top:5px}}
+#lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:100;align-items:center;justify-content:center;padding:30px}
+#lightbox.open{display:flex}
+#lightbox img{max-width:92vw;max-height:86vh;object-fit:contain}
+#lightbox button{position:absolute;top:18px;right:25px;background:none;border:0;color:#fff;font-size:38px;cursor:pointer}
+@media(max-width:800px){header{height:auto;min-height:75px;padding:10px 5%;flex-wrap:wrap}header nav{width:100%;gap:16px;padding:10px 0;overflow-x:auto;font-size:12px}.hero{min-height:330px;padding:55px 7%}.hero h1{font-size:30px}.gallery{grid-template-columns:repeat(2,1fr)}.info{grid-template-columns:1fr}.photo img{height:210px}}
+@media(max-width:520px){main{padding:48px 14px}.gallery{grid-template-columns:1fr}.photo img{height:235px}.intro h2{font-size:24px}.gallery-title{display:block}.gallery-title p{margin-top:5px}}
 </style>
 </head>
 <body>
@@ -60,29 +69,33 @@ footer strong{color:#fff;font-size:18px}
 <section class="hero">
 <div class="hero-inner">
 <div class="eyebrow">KDRONE26 · WINDOW CLEANING PROJECT</div>
-<h1>유리창 청소 작업사례</h1>
-<p>청소용 드론을 활용한 건물 외부 유리창 청소<br>현장 조건에 맞춘 유리면 오염 관리</p>
+<h1>고층건물 유리창 세척</h1>
+<p>청소용 드론을 활용한 고층건물 외부 유리창 세척<br>현장 조건에 맞춘 유리면 오염 관리</p>
 </div>
 </section>
 <main>
 <section class="intro">
 <div class="tag">KDRONE26 PROJECT PORTFOLIO</div>
-<h2>건물 유리창 청소 현장</h2>
-<p>KDRONE26의 청소용 드론을 활용한 유리창 청소 작업 사례를 소개합니다.</p>
+<h2>고층건물 유리창 세척</h2>
+<p>KDRONE26의 청소용 드론을 활용한 고층건물 유리창 세척 현장입니다.</p>
 </section>
 <section class="info" aria-label="작업 정보">
-<div><strong>작업 분야</strong><span>건물 외부 유리창 및 유리면 청소</span></div>
+<div><strong>작업 분야</strong><span>고층건물 외부 유리창 세척</span></div>
 <div><strong>작업 방식</strong><span>청소용 드론 활용</span></div>
 </section>
 <div class="gallery-title">
 <h2>현장 및 작업 사진</h2>
-<p>실제 작업 사진을 전달해 주시면 이곳에 등록합니다.</p>
+<p>사진을 클릭하면 크게 볼 수 있습니다.</p>
 </div>
-<section class="empty-gallery">
-<strong>작업 사진 등록 대기</strong>
-실제 현장 사진을 받으면 작업 전·후 사진으로 구분해 배치하겠습니다.
+<section class="gallery">
+<article class="photo" onclick="openPhoto('images/window-cleaning.jpg')"><img loading="lazy" src="images/window-cleaning.jpg" alt="KDRONE26 고층건물 유리창 세척 작업 사진 01"><div class="caption"><small>PROJECT PHOTO 01</small><h3>고층건물 유리창 세척</h3></div></article>
+<article class="photo" onclick="openPhoto('images/window-cleaning%20(2).jpg')"><img loading="lazy" src="images/window-cleaning%20(2).jpg" alt="KDRONE26 고층건물 유리창 세척 작업 사진 02"><div class="caption"><small>PROJECT PHOTO 02</small><h3>고층건물 유리창 세척</h3></div></article>
+<article class="photo" onclick="openPhoto('images/window-cleaning%20(3).jpg')"><img loading="lazy" src="images/window-cleaning%20(3).jpg" alt="KDRONE26 고층건물 유리창 세척 작업 사진 03"><div class="caption"><small>PROJECT PHOTO 03</small><h3>고층건물 유리창 세척</h3></div></article>
+<article class="photo" onclick="openPhoto('images/window-cleaning%20(4).jpg')"><img loading="lazy" src="images/window-cleaning%20(4).jpg" alt="KDRONE26 고층건물 유리창 세척 작업 사진 04"><div class="caption"><small>PROJECT PHOTO 04</small><h3>고층건물 유리창 세척</h3></div></article>
+<article class="photo" onclick="openPhoto('images/window-cleaning%20(5).jpg')"><img loading="lazy" src="images/window-cleaning%20(5).jpg" alt="KDRONE26 고층건물 유리창 세척 작업 사진 05"><div class="caption"><small>PROJECT PHOTO 05</small><h3>고층건물 유리창 세척</h3></div></article>
+<article class="photo" onclick="openPhoto('images/window-cleaning%20(6).jpg')"><img loading="lazy" src="images/window-cleaning%20(6).jpg" alt="KDRONE26 고층건물 유리창 세척 작업 사진 06"><div class="caption"><small>PROJECT PHOTO 06</small><h3>고층건물 유리창 세척</h3></div></article>
 </section>
-<div class="notice">※ 실제 작업 사진을 확인한 뒤 현장 기록으로 게시합니다.</div>
+<div class="notice">※ 위 사진은 KDRONE26이 직접 촬영한 해당 현장의 실제 작업 기록입니다.</div>
 </main>
 <section class="contact">
 <h2>청소 상담 및 견적 문의</h2>
@@ -91,5 +104,11 @@ footer strong{color:#fff;font-size:18px}
 <a class="phone" href="tel:01090918826">010.9091.8826</a>
 </section>
 <footer><strong>KDRONE26 · 한국드론청소</strong><p>이륙하는 순간 깨끗함이 시작된다.</p><p>대표: 김광연</p><p>© KDRONE26. All Rights Reserved.</p></footer>
+<div id="lightbox" onclick="closePhoto()"><button aria-label="닫기" onclick="closePhoto()">×</button><img id="lightbox-image" alt="확대된 작업 사진"></div>
+<script>
+function openPhoto(src){const box=document.getElementById('lightbox');const img=document.getElementById('lightbox-image');img.src=src;img.style.transform='none';box.classList.add('open')}
+function closePhoto(){document.getElementById('lightbox').classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+</script>
 </body>
 </html>
