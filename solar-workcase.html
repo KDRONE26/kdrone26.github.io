@@ -42,6 +42,8 @@ main{max-width:1180px;margin:0 auto;padding:65px 24px}
 .video-section p{font-size:14px;color:#666;margin-bottom:18px}
 .video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000;overflow:hidden}
 .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-watermark{position:absolute;top:14px;right:14px;z-index:2;pointer-events:none;padding:6px 10px;border-radius:5px;background:rgba(255,255,255,.82);font-size:clamp(12px,2vw,18px);font-weight:900;letter-spacing:-.5px;text-shadow:0 1px 1px rgba(0,0,0,.08)}
+.video-watermark .k{color:#E60012}.video-watermark .drone{color:#111}.video-watermark .number{color:#0066CC}
 .gallery-title h2{font-size:23px}
 .gallery-title p{font-size:13px;color:#777}
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
@@ -93,6 +95,7 @@ footer strong{color:#fff;font-size:18px}
 <h2>실제 태양광 청소 작업 영상</h2>
 <p>KDRONE26의 청소용 드론을 활용한 태양광 청소 작업 영상입니다.</p>
 <div class="video-frame">
+<div class="video-watermark" aria-hidden="true"><span class="k">K</span><span class="drone">DRONE</span><span class="number">26</span></div>
 <iframe src="https://www.youtube-nocookie.com/embed/le_Hzk_GA4c" title="KDRONE26 태양광 청소 작업 영상" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 </section>
